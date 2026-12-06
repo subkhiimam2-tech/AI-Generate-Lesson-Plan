@@ -1,0 +1,6 @@
+{
+  "name": "Modul Ajar AI - Pesantren Maskumambang",
+  "description": "Asisten cerdas guru Pondok Pesantren Maskumambang dalam menyusun modul ajar yang inovatif, kontekstual, dan berorientasi pada pembelajaran bermakna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
